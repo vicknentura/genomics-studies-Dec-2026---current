@@ -1,0 +1,5 @@
+species,category,count,proportion,no_host_tu_excluded
+Homo sapiens,Non-coding TU with intronic miRNA (Co-regulatory II),319,0.1995,493
+Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),196,0.1226,493
+Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),770,0.4816,493
+Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),314,0.1964,493

@@ -1,0 +1,470 @@
+source,native,name,p_value,intersection_size,term_size,species,category,n_host_genes
+GO:BP,GO:0035194,regulatory ncRNA-mediated post-transcriptional gene silencing,1.301223072033872e-08,9,616,Homo sapiens,Non-coding TU with intronic miRNA (Co-regulatory II),200
+GO:BP,GO:0016441,post-transcriptional gene silencing,1.4191448765226293e-08,9,622,Homo sapiens,Non-coding TU with intronic miRNA (Co-regulatory II),200
+GO:BP,GO:0031047,regulatory ncRNA-mediated gene silencing,3.2329969902371475e-08,9,682,Homo sapiens,Non-coding TU with intronic miRNA (Co-regulatory II),200
+GO:BP,GO:0035195,miRNA-mediated post-transcriptional gene silencing,6.56680543002107e-07,8,602,Homo sapiens,Non-coding TU with intronic miRNA (Co-regulatory II),200
+GO:BP,GO:0010608,post-transcriptional regulation of gene expression,1.7715251453949327e-06,9,1070,Homo sapiens,Non-coding TU with intronic miRNA (Co-regulatory II),200
+GO:BP,GO:0010629,negative regulation of gene expression,9.210032272569697e-05,9,1678,Homo sapiens,Non-coding TU with intronic miRNA (Co-regulatory II),200
+GO:BP,GO:0010558,negative regulation of macromolecule biosynthetic process,0.006136286992927005,9,2733,Homo sapiens,Non-coding TU with intronic miRNA (Co-regulatory II),200
+GO:BP,GO:0009890,negative regulation of biosynthetic process,0.007580413370705175,9,2802,Homo sapiens,Non-coding TU with intronic miRNA (Co-regulatory II),200
+GO:BP,GO:0010605,negative regulation of macromolecule metabolic process,0.01683992059636785,9,3080,Homo sapiens,Non-coding TU with intronic miRNA (Co-regulatory II),200
+GO:BP,GO:0009892,negative regulation of metabolic process,0.028246002387472737,9,3276,Homo sapiens,Non-coding TU with intronic miRNA (Co-regulatory II),200
+GO:BP,GO:0035194,regulatory ncRNA-mediated post-transcriptional gene silencing,3.8696340061645075e-42,32,616,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0016441,post-transcriptional gene silencing,5.3134363103954045e-42,32,622,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0031047,regulatory ncRNA-mediated gene silencing,1.075727482441994e-40,32,682,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0035195,miRNA-mediated post-transcriptional gene silencing,4.166657918238532e-40,31,602,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0010608,post-transcriptional regulation of gene expression,2.376331293975023e-34,32,1070,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0010629,negative regulation of gene expression,4.476700217165839e-28,32,1678,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0010558,negative regulation of macromolecule biosynthetic process,2.4309642901928364e-21,32,2733,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0009890,negative regulation of biosynthetic process,5.344324858612354e-21,32,2802,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0010605,negative regulation of macromolecule metabolic process,1.0560618077717245e-19,32,3080,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0009892,negative regulation of metabolic process,7.359284888699105e-19,32,3276,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0048523,negative regulation of cellular process,3.3261575283624497e-13,33,5510,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0048519,negative regulation of biological process,1.3256086712006327e-12,33,5753,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0010468,regulation of gene expression,9.732983510411254e-12,32,5549,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0010556,regulation of macromolecule biosynthetic process,1.6657576171847367e-11,32,5647,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0009889,regulation of biosynthetic process,4.2219647470585507e-11,32,5821,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0060255,regulation of macromolecule metabolic process,7.335954422801365e-10,32,6392,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0019222,regulation of metabolic process,7.446035491384234e-09,32,6900,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0010467,gene expression,2.64418745527964e-07,34,9232,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0009059,macromolecule biosynthetic process,9.584658318976477e-07,34,9605,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0009058,biosynthetic process,2.6030598123439825e-05,34,10639,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0043170,macromolecule metabolic process,0.0010330633741281584,34,11942,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0050794,regulation of cellular process,0.009731964880983981,33,11962,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0050789,regulation of biological process,0.027604310656929226,33,12397,Homo sapiens,Non-coding TU with exonic miRNA (Co-regulatory I),126
+GO:BP,GO:0048731,system development,9.997177767661179e-15,211,4023,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0007275,multicellular organism development,1.1188258634630451e-13,232,4690,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0032502,developmental process,1.2893552978772267e-13,295,6535,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048856,anatomical structure development,9.927725644335683e-12,269,5948,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0009653,anatomical structure morphogenesis,9.21393335392858e-11,149,2699,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0051128,regulation of cellular component organization,2.5207842233598283e-10,137,2427,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0032501,multicellular organismal process,3.2351637892961737e-10,309,7337,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0051179,localization,7.001834373269807e-10,247,5493,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0007399,nervous system development,1.995762117043362e-09,141,2597,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0006810,transport,5.143087903906454e-09,205,4370,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048522,positive regulation of cellular process,5.236157589226525e-09,252,5739,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048468,cell development,1.159516882193541e-08,148,2842,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0022008,neurogenesis,1.8472340869492937e-08,105,1769,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0030154,cell differentiation,2.5479217100431382e-08,205,4443,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048869,cellular developmental process,2.6031909039797752e-08,205,4444,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048699,generation of neurons,3.301654436108748e-08,94,1523,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0010646,regulation of cell communication,3.7502252512996784e-08,170,3480,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0023051,regulation of signaling,6.077596794738758e-08,169,3473,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0007154,cell communication,1.115880331627366e-07,275,6598,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0033036,macromolecule localization,1.1229884068644812e-07,146,2876,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0051234,establishment of localization,1.1529097132354493e-07,215,4804,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0030182,neuron differentiation,1.3374221043357637e-07,89,1444,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048518,positive regulation of biological process,1.344083874434429e-07,260,6150,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0023052,signaling,1.6332633055202653e-07,273,6558,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048666,neuron development,7.958151826440835e-07,75,1167,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0035556,intracellular signal transduction,9.464978940885526e-07,146,2963,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0051716,cellular response to stimulus,1.2412973776049264e-06,297,7425,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0009966,regulation of signal transduction,1.3083035421048427e-06,148,3031,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048583,regulation of response to stimulus,1.8517468300634273e-06,182,3993,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0007166,cell surface receptor signaling pathway,2.059646217432924e-06,140,2834,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0031175,neuron projection development,2.0661448034452594e-06,67,1010,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0051239,regulation of multicellular organismal process,2.483546922226341e-06,143,2923,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0051130,positive regulation of cellular component organization,3.470500944086861e-06,70,1091,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0010975,regulation of neuron projection development,5.080313417493087e-06,38,426,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0007165,signal transduction,5.8500411617305875e-06,250,6063,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0006996,organelle organization,6.338897140702896e-06,165,3573,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0008104,intracellular protein localization,1.2246653060709693e-05,121,2401,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0050793,regulation of developmental process,1.3333600428599983e-05,122,2431,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0120035,regulation of plasma membrane bounded cell projection organization,1.5442411821805355e-05,47,623,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0010648,negative regulation of cell communication,1.9748754223911053e-05,83,1449,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0023057,negative regulation of signaling,1.9748754223911053e-05,83,1449,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0050794,regulation of cellular process,2.1124034893544203e-05,428,11962,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0071495,cellular response to endogenous stimulus,2.3938406285485083e-05,74,1238,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0031344,regulation of cell projection organization,3.39138350065711e-05,47,639,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048513,animal organ development,3.71996636266559e-05,142,3018,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0065008,regulation of biological quality,3.7269207979387285e-05,140,2963,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0072359,circulatory system development,4.03330787352713e-05,69,1135,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0030030,cell projection organization,4.891819728203086e-05,89,1628,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048646,anatomical structure formation involved in morphogenesis,5.244915813004019e-05,71,1190,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0120036,plasma membrane bounded cell projection organization,5.494512735655356e-05,87,1582,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0007010,cytoskeleton organization,5.7968153362853834e-05,85,1534,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0141124,intracellular signaling cassette,6.334767346077185e-05,98,1866,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0007267,cell-cell signaling,6.359593384293528e-05,76,1316,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0034329,cell junction assembly,6.882571251716564e-05,40,509,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048585,negative regulation of response to stimulus,7.35635591139282e-05,91,1693,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0050789,regulation of biological process,0.00010906522960087561,437,12397,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0009887,animal organ morphogenesis,0.00011049813614417484,62,1000,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:1901701,cellular response to oxygen-containing compound,0.00013147230029530874,70,1194,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0009968,negative regulation of signal transduction,0.00013789093298631272,76,1341,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0065007,biological regulation,0.00014166054635679886,448,12804,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0009719,response to endogenous stimulus,0.00014881945278372258,81,1467,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048523,negative regulation of cellular process,0.00016037368687337166,225,5510,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0015031,protein transport,0.00017035725592919518,79,1422,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0034330,cell junction organization,0.000173056676359307,54,829,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0031345,negative regulation of cell projection organization,0.00019372305597960298,21,178,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0032879,regulation of localization,0.00021579196525750227,98,1914,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0000902,cell morphogenesis,0.00023490376652134044,61,998,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0030029,actin filament-based process,0.0002511092826814013,53,816,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:2000026,regulation of multicellular organismal development,0.0003011196495838739,77,1392,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0022603,regulation of anatomical structure morphogenesis,0.00031673031046234093,53,822,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048667,cell morphogenesis involved in neuron differentiation,0.00036753210220385313,42,584,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048519,negative regulation of biological process,0.00040068723484276307,231,5753,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048870,cell motility,0.0005264590048738188,92,1794,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0060284,regulation of cell development,0.0005979152866164797,52,816,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0045595,regulation of cell differentiation,0.000716057845481056,82,1549,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0051093,negative regulation of developmental process,0.0007915766386335048,56,916,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:1901700,response to oxygen-containing compound,0.0008437149477948475,85,1632,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0016477,cell migration,0.0008948154504288185,81,1532,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0030036,actin cytoskeleton organization,0.0009830489417993363,47,716,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0035239,tube morphogenesis,0.0010325376526405926,54,877,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0071840,cellular component organization or biogenesis,0.0011047868589942826,317,8538,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:1901699,cellular response to nitrogen compound,0.0011797080954203492,45,676,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0009888,tissue development,0.0012368957276483114,99,2014,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0016043,cellular component organization,0.0013115006341740687,310,8325,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0009790,embryo development,0.00147422741383141,64,1126,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0009893,positive regulation of metabolic process,0.0015683120391639653,149,3410,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0007264,small GTPase-mediated signal transduction,0.0019499141613764863,36,493,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0050896,response to stimulus,0.002232609095651049,331,9051,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048812,neuron projection morphogenesis,0.002289885368703192,43,648,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0016192,vesicle-mediated transport,0.0024929626404364687,81,1572,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0051129,negative regulation of cellular component organization,0.0025045719738113923,45,695,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0007163,establishment or maintenance of cell polarity,0.0027538859797325995,22,226,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0030010,establishment of cell polarity,0.002890802915380337,18,159,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0032870,cellular response to hormone stimulus,0.002981909270743081,44,677,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0036211,protein modification process,0.0035035452856568435,110,2360,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048589,developmental growth,0.0038350536352511327,43,661,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0010604,positive regulation of macromolecule metabolic process,0.0041441389269920035,138,3152,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0045893,positive regulation of DNA-templated transcription,0.004254063351616303,84,1672,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0120039,plasma membrane bounded cell projection morphogenesis,0.004308683825827639,43,664,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:1902680,positive regulation of RNA biosynthetic process,0.004458893624003789,84,1674,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0045596,negative regulation of cell differentiation,0.004478283143056958,43,665,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0070848,response to growth factor,0.00461130176818112,46,734,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0001944,vasculature development,0.004777782323106998,47,758,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048858,cell projection morphogenesis,0.005220702874715698,43,669,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0006793,phosphorus metabolic process,0.006433157957268796,103,2199,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0044087,regulation of cellular component biogenesis,0.0067627669759193045,57,1006,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:1903047,mitotic cell cycle process,0.007349383138493548,46,747,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0050678,regulation of epithelial cell proliferation,0.007723983711899413,28,356,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0007167,enzyme-linked receptor protein signaling pathway,0.008181787775231578,56,988,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0010721,negative regulation of cell development,0.008209456093253329,23,260,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0071363,cellular response to growth factor stimulus,0.00883824365561245,44,706,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0040007,growth,0.009420762938666519,53,920,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0033043,regulation of organelle organization,0.009786155920926843,63,1167,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0099536,synaptic signaling,0.010096896898473427,48,803,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0051056,regulation of small GTPase mediated signal transduction,0.010377357579482212,25,302,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0006796,phosphate-containing compound metabolic process,0.010438279582036008,102,2196,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0070887,cellular response to chemical stimulus,0.01107206381466785,102,2199,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0042127,regulation of cell population proliferation,0.01223246627395844,81,1639,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0051094,positive regulation of developmental process,0.013277461629144758,68,1305,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0051254,positive regulation of RNA metabolic process,0.013877192060593055,87,1804,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+REAC,REAC:R-HSA-373752,Netrin-1 signaling,0.013923976454178519,9,43,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0001501,skeletal system development,0.014210139296425934,36,538,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0050808,synapse organization,0.014708570907540755,37,561,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+KEGG,KEGG:05032,Morphine addiction,0.01572463731365532,12,89,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0099173,postsynapse organization,0.015966936988293635,21,233,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0050767,regulation of neurogenesis,0.016328665238247796,27,350,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048514,blood vessel morphogenesis,0.016800246529149104,40,632,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0071375,cellular response to peptide hormone stimulus,0.01719860445955467,27,351,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0099537,trans-synaptic signaling,0.017281264500280093,46,772,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:1901698,response to nitrogen compound,0.017834834137486103,53,941,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0007015,actin filament organization,0.018406301188711,32,457,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0001568,blood vessel development,0.018467297321510083,44,727,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0032535,regulation of cellular component size,0.019066526331097684,27,353,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0035295,tube development,0.020448577788515554,59,1094,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0050920,regulation of chemotaxis,0.021687510426810882,19,201,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0008283,cell population proliferation,0.022020159121503714,92,1961,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048706,embryonic skeletal system development,0.022353379548762365,15,133,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0007155,cell adhesion,0.02460005685370896,75,1512,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0045744,negative regulation of G protein-coupled receptor signaling pathway,0.024615679751303552,10,61,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0061024,membrane organization,0.0247628009284613,46,783,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0010647,positive regulation of cell communication,0.024871286813375918,85,1778,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+KEGG,KEGG:04360,Axon guidance,0.025234490182198376,18,183,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0051049,regulation of transport,0.025366326536720846,77,1566,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0023056,positive regulation of signaling,0.02539688756024636,85,1779,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:1902531,regulation of intracellular signal transduction,0.02751972504607397,91,1945,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0045184,establishment of protein localization,0.030640506915240125,88,1869,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0061564,axon development,0.031019586405171155,34,513,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0045944,positive regulation of transcription by RNA polymerase II,0.03140127148013559,64,1237,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+KEGG,KEGG:01522,Endocrine resistance,0.03254318324388131,12,96,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0010557,positive regulation of macromolecule biosynthetic process,0.034175042058863035,112,2538,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0051960,regulation of nervous system development,0.03728643535762669,30,430,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0000278,mitotic cell cycle,0.03755902147056943,50,893,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0007409,axonogenesis,0.03791627128397873,31,452,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0007416,synapse assembly,0.03811050801445973,22,266,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0030334,regulation of cell migration,0.03967142682624268,52,944,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0043412,macromolecule modification,0.039892771041747446,112,2547,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0120033,negative regulation of plasma membrane bounded cell projection assembly,0.04055803135806932,8,40,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0044057,regulation of system process,0.041915523904922015,35,543,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0031589,cell-substrate adhesion,0.04377859801491875,26,349,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0045597,positive regulation of cell differentiation,0.047251016711146496,48,852,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+KEGG,KEGG:04330,Notch signaling pathway,0.0482251595890431,9,60,Homo sapiens,Coding TU with intronic miRNA (Direct/co-expression I),696
+GO:BP,GO:0048856,anatomical structure development,0.0002545957336239426,114,5948,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0097193,intrinsic apoptotic signaling pathway,0.0012252826305231598,17,318,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0009966,regulation of signal transduction,0.0015373694519456248,68,3031,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0033554,cellular response to stress,0.0021694587922027977,48,1856,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+REAC,REAC:R-HSA-5663205,Infectious disease,0.0024389965481556677,38,1062,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0035556,intracellular signal transduction,0.0030594833209428725,66,2963,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0050794,regulation of cellular process,0.0030851882990599057,187,11962,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0048518,positive regulation of biological process,0.0030878577850416123,113,6150,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0050789,regulation of biological process,0.003202143767883978,192,12397,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:1902531,regulation of intracellular signal transduction,0.0034758303728632295,49,1945,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+REAC,REAC:R-HSA-9824446,Viral Infection Pathways,0.0036796835358959908,33,873,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0032502,developmental process,0.0037119780814975265,118,6535,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0051716,cellular response to stimulus,0.0037237571640824775,130,7425,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0048519,negative regulation of biological process,0.00413196785252205,107,5753,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0007249,canonical NF-kappaB signal transduction,0.005126877261162994,16,315,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0080090,regulation of primary metabolic process,0.005270888259444889,99,5215,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0023051,regulation of signaling,0.006180625469885928,73,3473,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0048522,positive regulation of cellular process,0.006785522998756578,106,5739,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0007275,multicellular organism development,0.006948771519157482,91,4690,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0051402,neuron apoptotic process,0.009629011972685736,15,293,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0006950,response to stress,0.010199120794428496,80,3984,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0048523,negative regulation of cellular process,0.010925401990579417,102,5510,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0048583,regulation of response to stimulus,0.011134595008954112,80,3993,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0010646,regulation of cell communication,0.013161246065610225,72,3480,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0065007,biological regulation,0.017431472874357066,194,12804,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0051252,regulation of RNA metabolic process,0.02013952380510536,74,3654,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0019222,regulation of metabolic process,0.021099220767271238,120,6900,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+REAC,REAC:R-HSA-8953854,Metabolism of RNA,0.024755205129986985,27,710,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0080134,regulation of response to stress,0.032370107598453955,37,1410,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0006974,DNA damage response,0.03445744444267236,28,929,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:1902532,negative regulation of intracellular signal transduction,0.03521167680882652,23,681,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+KEGG,KEGG:04137,Mitophagy - animal,0.03816407959693731,8,103,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0050896,response to stimulus,0.039586782174425045,147,9051,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0009653,anatomical structure morphogenesis,0.046968389862452754,58,2699,Homo sapiens,Coding TU with exonic miRNA (Direct/co-expression II),291
+GO:BP,GO:0035195,miRNA-mediated post-transcriptional gene silencing,1.315879850419311e-25,22,447,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0035194,regulatory ncRNA-mediated post-transcriptional gene silencing,1.8588193027618558e-25,22,454,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0016441,post-transcriptional gene silencing,2.611413259421521e-25,22,461,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0031047,regulatory ncRNA-mediated gene silencing,3.314185677876788e-24,22,517,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0010608,post-transcriptional regulation of gene expression,1.3809637812420973e-19,22,840,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0010629,negative regulation of gene expression,7.823870509282995e-18,24,1368,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0010558,negative regulation of macromolecule biosynthetic process,2.057844418923197e-12,24,2352,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0009890,negative regulation of biosynthetic process,3.882735393158534e-12,24,2419,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0010605,negative regulation of macromolecule metabolic process,2.3202028703246893e-11,24,2619,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0009892,negative regulation of metabolic process,9.623338510642436e-11,24,2791,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0048523,negative regulation of cellular process,4.44325646994052e-09,28,4924,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0048519,negative regulation of biological process,1.3699454807727467e-08,28,5147,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0010468,regulation of gene expression,2.377491262618309e-07,26,4831,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0010556,regulation of macromolecule biosynthetic process,3.48905677107388e-07,26,4912,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0009889,regulation of biosynthetic process,7.353310020526104e-07,26,5074,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0060255,regulation of macromolecule metabolic process,3.8061136237346374e-06,26,5454,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0019222,regulation of metabolic process,2.0192256831504285e-05,26,5875,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0010467,gene expression,0.00019355797301080882,30,8791,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0009059,macromolecule biosynthetic process,0.0004474290792962164,30,9087,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0009058,biosynthetic process,0.0051583310090850135,30,10029,Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),112
+GO:BP,GO:0007275,multicellular organism development,1.0400338903759394e-12,133,4535,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048731,system development,1.9745558951096392e-12,118,3806,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0032502,developmental process,2.411967043597895e-12,165,6327,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0030154,cell differentiation,5.877819996524334e-12,128,4372,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048869,cellular developmental process,5.9840077232810686e-12,128,4373,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048856,anatomical structure development,8.936029849855335e-12,153,5738,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048518,positive regulation of biological process,1.796988942848047e-10,149,5712,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0006796,phosphate-containing compound metabolic process,3.8406965464006033e-10,70,1819,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0006793,phosphorus metabolic process,4.155960582418003e-10,70,1822,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0065007,biological regulation,4.25782050815077e-10,256,12498,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048522,positive regulation of cellular process,1.0522962773412895e-09,140,5332,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048468,cell development,1.4679939991510187e-09,92,2873,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0050789,regulation of biological process,1.7625783878521583e-09,249,12137,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0009987,cellular process,3.944353688175382e-09,350,20290,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0022008,neurogenesis,8.870353735122391e-09,64,1685,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0009653,anatomical structure morphogenesis,9.435470045984761e-09,84,2586,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048699,generation of neurons,2.9340364369921255e-08,57,1437,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048513,animal organ development,5.5237187419527415e-08,91,3016,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0050794,regulation of cellular process,1.281808585749192e-07,237,11716,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0007399,nervous system development,1.8011318647527093e-07,75,2310,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0023051,regulation of signaling,2.1646856387089276e-07,93,3194,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0030182,neuron differentiation,2.703042579789442e-07,53,1354,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0051239,regulation of multicellular organismal process,2.942994041057837e-07,84,2766,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0050793,regulation of developmental process,3.910650969927126e-07,77,2444,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0010604,positive regulation of macromolecule metabolic process,3.989845951588331e-07,84,2783,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048523,negative regulation of cellular process,8.26189118470177e-07,124,4924,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0032501,multicellular organismal process,1.3977009810084899e-06,176,8009,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0009893,positive regulation of metabolic process,1.5773863858149266e-06,87,3012,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048666,neuron development,1.6186607251880775e-06,45,1093,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048519,negative regulation of biological process,1.7086157384381144e-06,127,5147,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0065008,regulation of biological quality,2.6838533971248887e-06,81,2745,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0010646,regulation of cell communication,2.7376463051348138e-06,90,3198,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0009966,regulation of signal transduction,5.03106242736493e-06,78,2634,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0006810,transport,7.2288788944297195e-06,103,3943,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0072359,circulatory system development,7.570988141263814e-06,45,1149,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0071840,cellular component organization or biogenesis,8.340837394284417e-06,161,7264,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0019538,protein metabolic process,9.229599557711891e-06,101,3854,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0141124,intracellular signaling cassette,9.976611800292482e-06,54,1545,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0000902,cell morphogenesis,1.1308699630841179e-05,39,922,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0016477,cell migration,1.2478638789937441e-05,49,1337,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0051234,establishment of localization,1.253469805584535e-05,106,4145,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0036211,protein modification process,1.3241635111895107e-05,61,1875,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0040011,locomotion,1.4015048386167577e-05,43,1090,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0016043,cellular component organization,1.4538543831251904e-05,157,7076,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0031175,neuron projection development,1.474590367032481e-05,39,931,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0034330,cell junction organization,1.7872582200953247e-05,34,745,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048667,cell morphogenesis involved in neuron differentiation,2.0079341706103587e-05,28,533,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048583,regulation of response to stimulus,2.020721016693835e-05,93,3487,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0050808,synapse organization,2.3574473324895193e-05,28,537,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0061564,axon development,2.3870743432038942e-05,25,437,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0051128,regulation of cellular component organization,3.061202962647227e-05,68,2251,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0045595,regulation of cell differentiation,3.711768513753852e-05,53,1561,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0120036,plasma membrane bounded cell projection organization,4.4627093515284985e-05,50,1436,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0007409,axonogenesis,4.812526101396946e-05,23,388,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0007166,cell surface receptor signaling pathway,5.596160421096232e-05,71,2433,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0035556,intracellular signal transduction,5.837733540960753e-05,72,2485,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0043412,macromolecule modification,8.398671868092885e-05,62,2020,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0030030,cell projection organization,0.00011728809897867337,50,1481,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0060255,regulation of macromolecule metabolic process,0.00012387024494521772,126,5454,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0035239,tube morphogenesis,0.0001266643923244687,36,887,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0009719,response to endogenous stimulus,0.00013131377373679922,48,1397,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:2000026,regulation of multicellular organismal development,0.00013796989930198023,47,1355,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0035295,tube development,0.000174053354627459,42,1148,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0051094,positive regulation of developmental process,0.0001754416958745391,45,1278,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0120039,plasma membrane bounded cell projection morphogenesis,0.00018319122582601726,28,592,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048858,cell projection morphogenesis,0.0002254116529057724,28,598,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0007155,cell adhesion,0.0003175983431638635,45,1305,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0051179,localization,0.00033422032346791227,113,4803,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0016310,phosphorylation,0.0003456083809643497,33,803,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0051241,negative regulation of multicellular organismal process,0.00037063442078287637,39,1052,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0051960,regulation of nervous system development,0.0003790294826027707,23,435,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048812,neuron projection morphogenesis,0.00038587623289203693,27,577,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048870,cell motility,0.00040206737618355093,51,1588,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0019222,regulation of metabolic process,0.00048460126576941193,131,5875,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0030334,regulation of cell migration,0.0005257496132973357,33,818,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0060284,regulation of cell development,0.0005872663961842197,32,782,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0050767,regulation of neurogenesis,0.0006476034839860018,20,348,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0010557,positive regulation of macromolecule biosynthetic process,0.0006601104535284264,66,2340,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0009887,animal organ morphogenesis,0.0006989356478367213,38,1036,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0060562,epithelial tube morphogenesis,0.0007758589017559703,20,352,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0007507,heart development,0.0009756877121669334,27,605,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0006468,protein phosphorylation,0.0010144631116810843,30,722,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0051246,regulation of protein metabolic process,0.0010330194852526979,41,1183,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0006996,organelle organization,0.0010596329188376624,79,3041,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0023057,negative regulation of signaling,0.0011103921979974008,44,1320,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0010648,negative regulation of cell communication,0.001133244557404163,44,1321,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0051129,negative regulation of cellular component organization,0.0011376052967730203,28,648,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0009891,positive regulation of biosynthetic process,0.0011968700336643949,67,2430,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0080090,regulation of primary metabolic process,0.00123589788463324,105,4471,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0022603,regulation of anatomical structure morphogenesis,0.0015063786249220979,31,776,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0008152,metabolic process,0.0015911271077803477,244,13249,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:2000145,regulation of cell motility,0.0020120851690796702,33,869,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0071495,cellular response to endogenous stimulus,0.0020597614954208244,40,1171,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0051961,negative regulation of nervous system development,0.002187480396057319,12,138,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0042592,homeostatic process,0.0022163790649046963,50,1634,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0065009,regulation of molecular function,0.0023613304856053854,24,520,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0009888,tissue development,0.0024496314202570816,57,1978,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0016192,vesicle-mediated transport,0.002745790136634415,43,1320,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0050790,regulation of catalytic activity,0.0033785351385936294,20,387,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+REAC,REAC:R-MMU-196783,Coenzyme A biosynthesis,0.004094726601640511,4,7,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0050770,regulation of axonogenesis,0.004275303924367795,11,122,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0010468,regulation of gene expression,0.004915103715723366,109,4831,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048585,negative regulation of response to stimulus,0.0049757048241180915,47,1538,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0009968,negative regulation of signal transduction,0.0053984510739163915,40,1218,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0040012,regulation of locomotion,0.005685755578761821,33,912,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0010556,regulation of macromolecule biosynthetic process,0.006193035139643765,110,4912,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0043542,endothelial cell migration,0.007720613926806911,14,212,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0009967,positive regulation of signal transduction,0.008810925437685203,43,1382,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0050768,negative regulation of neurogenesis,0.009231792485802519,11,132,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0031589,cell-substrate adhesion,0.01003589681470916,17,312,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0030099,myeloid cell differentiation,0.010955147202078911,21,455,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0001568,blood vessel development,0.012099670621120698,28,733,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048584,positive regulation of response to stimulus,0.01213882924839665,56,2034,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0051254,positive regulation of RNA metabolic process,0.013414899815523467,48,1645,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0030029,actin filament-based process,0.013680859308637104,26,656,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+KEGG,KEGG:04360,Axon guidance,0.016493761388685215,12,181,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0009889,regulation of biosynthetic process,0.016578264137629136,111,5074,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:1902531,regulation of intracellular signal transduction,0.016773661614432434,48,1659,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0014706,striated muscle tissue development,0.016873520288019767,20,431,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0120035,regulation of plasma membrane bounded cell projection organization,0.018009942607115328,24,586,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0051247,positive regulation of protein metabolic process,0.02378749915291753,24,596,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0061515,myeloid cell development,0.02388416195906524,9,95,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048729,tissue morphogenesis,0.02423999636458084,25,637,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0031344,regulation of cell projection organization,0.024449106321023067,24,597,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0001944,vasculature development,0.02585722574586819,28,764,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0001932,regulation of protein phosphorylation,0.02626924706639953,14,236,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0031399,regulation of protein modification process,0.027709312940061428,20,446,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0000165,MAPK cascade,0.02836844857584601,25,643,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0009725,response to hormone,0.02854589779784848,30,854,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0051494,negative regulation of cytoskeleton organization,0.029357069775132225,11,149,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0060429,epithelium development,0.030208990484039116,38,1217,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0006935,chemotaxis,0.03472349232632826,18,379,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0060537,muscle tissue development,0.0357505805700032,20,454,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0043067,regulation of programmed cell death,0.036535374681112794,42,1417,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0098657,import into cell,0.03669434594669909,28,779,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0042325,regulation of phosphorylation,0.036784971293955304,15,276,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0042330,taxis,0.03723614954437801,18,381,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0051174,regulation of phosphorus metabolic process,0.03755320335980983,19,418,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0007411,axon guidance,0.04237890499395082,12,184,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0070887,cellular response to chemical stimulus,0.04293481783029621,55,2074,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0006897,endocytosis,0.0458375393005147,23,580,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+KEGG,KEGG:04820,Cytoskeleton in muscle cells,0.046216343329438095,13,232,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0097485,neuron projection guidance,0.04716994131465812,12,186,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+KEGG,KEGG:05205,Proteoglycans in cancer,0.04743418733150061,12,203,Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),414
+GO:BP,GO:0048522,positive regulation of cellular process,1.9307514080455568e-07,88,5332,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0048519,negative regulation of biological process,4.907171638273336e-07,85,5147,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0048518,positive regulation of biological process,5.155945313345948e-07,91,5712,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0080090,regulation of primary metabolic process,2.0599446583322825e-06,76,4471,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:1902532,negative regulation of intracellular signal transduction,8.661002680829799e-06,23,616,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0019538,protein metabolic process,1.3096067540021857e-05,67,3854,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0065007,biological regulation,1.5630111088359483e-05,150,12498,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0010604,positive regulation of macromolecule metabolic process,1.6315704897453096e-05,54,2783,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0060255,regulation of macromolecule metabolic process,2.1742836042349357e-05,84,5454,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0050789,regulation of biological process,3.468651974434647e-05,146,12137,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0009893,positive regulation of metabolic process,3.5990618301267586e-05,56,3012,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0009968,negative regulation of signal transduction,4.0089777483644965e-05,32,1218,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0035556,intracellular signal transduction,5.828088409004512e-05,49,2485,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0048523,negative regulation of cellular process,6.751511391216668e-05,77,4924,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0023057,negative regulation of signaling,7.663861889390136e-05,33,1320,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0010648,negative regulation of cell communication,7.801580236237372e-05,33,1321,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0141124,intracellular signaling cassette,0.0001015979170182552,36,1545,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0019219,regulation of nucleobase-containing compound metabolic process,0.00010891092205371014,60,3450,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0051179,localization,0.00012018332167347362,75,4803,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0009057,macromolecule catabolic process,0.00014006994188932664,30,1152,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0019222,regulation of metabolic process,0.0001496387816540945,86,5875,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:1902531,regulation of intracellular signal transduction,0.0001959123602111067,37,1659,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0006950,response to stress,0.00019970542694419975,61,3596,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0023051,regulation of signaling,0.0002688151843796365,56,3194,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0051252,regulation of RNA metabolic process,0.0002745140514881151,56,3196,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0010646,regulation of cell communication,0.0002803271774961687,56,3198,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0048585,negative regulation of response to stimulus,0.00028143951468194244,35,1538,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0008104,intracellular protein localization,0.0002881774960813802,44,2217,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0010468,regulation of gene expression,0.00034387944684269415,74,4831,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0050794,regulation of cellular process,0.00046392400800801943,139,11716,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0010556,regulation of macromolecule biosynthetic process,0.000676891949055143,74,4912,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0033036,macromolecule localization,0.0007756424269900745,48,2622,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0051246,regulation of protein metabolic process,0.0008226382964648958,29,1183,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0009966,regulation of signal transduction,0.00088617202812491,48,2634,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0048583,regulation of response to stimulus,0.000896086045930852,58,3487,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0006810,transport,0.0009959297960217461,63,3943,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0051254,positive regulation of RNA metabolic process,0.0013638201974084908,35,1645,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0001525,angiogenesis,0.0016177345552214428,18,528,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:1902533,positive regulation of intracellular signal transduction,0.001916734199317539,25,962,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0006355,regulation of DNA-templated transcription,0.0022524351108738306,51,2975,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:2001141,regulation of RNA biosynthetic process,0.002297795231161451,51,2977,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0009889,regulation of biosynthetic process,0.0024539028008960604,74,5074,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0051234,establishment of localization,0.002614881432685879,64,4145,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0051128,regulation of cellular component organization,0.002948040794615413,42,2251,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0010557,positive regulation of macromolecule biosynthetic process,0.003217862915402393,43,2340,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0006351,DNA-templated transcription,0.0032344576397285675,52,3098,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+REAC,REAC:R-MMU-5673001,RAF/MAP kinase cascade,0.0049181408802648355,14,259,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0033554,cellular response to stress,0.005028163358379205,34,1666,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0009056,catabolic process,0.0052953079348964155,40,2141,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+REAC,REAC:R-MMU-5684996,MAPK1/MAPK3 signaling,0.006364579259124735,14,265,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0009891,positive regulation of biosynthetic process,0.008475139940651166,43,2430,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0009987,cellular process,0.009039859238156107,200,20290,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0050793,regulation of developmental process,0.009797240436243748,43,2444,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0036211,protein modification process,0.00981959713006165,36,1875,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0006357,regulation of transcription by RNA polymerase II,0.010244266222735185,37,1958,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0015931,nucleobase-containing compound transport,0.010457476110734784,10,188,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0006366,transcription by RNA polymerase II,0.011323623694794654,38,2047,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0097193,intrinsic apoptotic signaling pathway,0.013739991104839396,12,285,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+REAC,REAC:R-MMU-5683057,MAPK family signaling cascades,0.015392562293672647,14,287,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0048514,blood vessel morphogenesis,0.01680130461866907,18,625,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0045893,positive regulation of DNA-templated transcription,0.0187944012269785,31,1539,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:1902680,positive regulation of RNA biosynthetic process,0.019279815017928085,31,1541,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0032502,developmental process,0.03068805624881938,83,6327,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0080135,regulation of cellular response to stress,0.031184122011849863,15,473,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0051094,positive regulation of developmental process,0.03204169421862234,27,1278,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0048856,anatomical structure development,0.033434002963570846,77,5738,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0032879,regulation of localization,0.03530347332315337,33,1747,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0070887,cellular response to chemical stimulus,0.03670109314083346,37,2074,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0009653,anatomical structure morphogenesis,0.03931209167427813,43,2586,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0042981,regulation of apoptotic process,0.0408158525279651,28,1371,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0009967,positive regulation of signal transduction,0.04705520895845132,28,1382,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0032880,regulation of protein localization,0.04792761861080563,20,808,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0010558,negative regulation of macromolecule biosynthetic process,0.048390085900646924,40,2352,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0060341,regulation of cellular localization,0.04913084258298768,15,492,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0043412,macromolecule modification,0.049289987610492865,36,2020,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0006412,translation,0.049449565862053686,18,678,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239
+GO:BP,GO:0160307,protein biosynthetic process,0.049449565862053686,18,678,Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),239

@@ -1,0 +1,22 @@
+species,chromosome,precursor_loci,unique_precursors,unique_urs,plus_strand,minus_strand,median_precursor_length,mature_loci,share_of_precursor_loci
+Mus musculus,1,71,65,65,42,29,84.0,212,0.0463
+Mus musculus,2,362,148,129,325,37,87.0,445,0.2363
+Mus musculus,3,54,53,52,27,27,75.5,154,0.0352
+Mus musculus,4,60,58,57,25,35,83.0,173,0.0392
+Mus musculus,5,64,59,59,34,30,82.0,162,0.0418
+Mus musculus,6,48,45,45,17,31,83.0,169,0.0313
+Mus musculus,7,91,89,88,44,47,74.0,278,0.0594
+Mus musculus,8,59,57,57,29,30,80.0,178,0.0385
+Mus musculus,9,57,55,55,31,26,77.0,176,0.0372
+Mus musculus,10,54,54,54,33,21,82.5,163,0.0352
+Mus musculus,11,91,89,89,54,37,81.0,226,0.0594
+Mus musculus,12,104,100,98,75,29,80.0,284,0.0679
+Mus musculus,13,42,38,36,24,18,90.0,143,0.0274
+Mus musculus,14,49,45,45,24,25,87.0,130,0.032
+Mus musculus,15,54,51,50,24,30,73.5,156,0.0352
+Mus musculus,16,39,37,37,20,19,85.0,132,0.0255
+Mus musculus,17,48,45,44,23,25,68.0,142,0.0313
+Mus musculus,18,36,36,36,16,20,71.5,113,0.0235
+Mus musculus,19,44,38,37,21,23,70.5,123,0.0287
+Mus musculus,X,105,94,91,34,71,80.0,283,0.0685
+Mus musculus,Y,0,0,0,0,0,0.0,66,0.0

@@ -1,0 +1,5 @@
+species,category,count,proportion,no_host_tu_excluded
+Mus musculus,Non-coding TU with intronic miRNA (Co-regulatory II),112,0.0914,306
+Mus musculus,Non-coding TU with exonic miRNA (Co-regulatory I),144,0.1175,306
+Mus musculus,Coding TU with intronic miRNA (Direct/co-expression I),732,0.5971,306
+Mus musculus,Coding TU with exonic miRNA (Direct/co-expression II),238,0.1941,306
